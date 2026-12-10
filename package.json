@@ -2,7 +2,7 @@
   "name": "snyk.nvim",
   "version": "0.1.0",
   "description": "snyk integration in neovim",
-  "main": "index.ts",
+  "main": "index.js",
   "scripts": {
     "test": "vusted ./test"
   },
@@ -22,8 +22,7 @@
   "homepage": "https://github.com/maorun/snyk.nvim#readme",
   "dependencies": {
     "@snyk/cloud-config-parser": "^1.15.1",
-    "snyk": "^1.1307.0",
-    "ts-node": "^10.9.2"
+    "snyk": "^1.1307.0"
   },
   "overrides": {
     "yaml": "2.9.1"

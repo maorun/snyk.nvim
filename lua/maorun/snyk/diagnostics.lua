@@ -56,11 +56,10 @@ function M.performIaC(fullPath, currentFile, fullFile, json, rootDir) -- Added r
         end
         local linenumber = 0
         return Job:new({
-            command = 'npx',
+            command = 'node',
             cwd = rootDir, -- Used rootDir
             args = {
-                'ts-node',
-                'index.ts',
+                'index.js',
                 fullPath,
                 result.msg,
             },
