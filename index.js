@@ -1,8 +1,8 @@
-import {
+const {
   CloudConfigFileTypes,
   issuesToLineNumbers,
-} from "@snyk/cloud-config-parser";
-import { readFileSync } from "fs";
+} = require("@snyk/cloud-config-parser");
+const { readFileSync } = require("fs");
 
 console.log(
   issuesToLineNumbers(
